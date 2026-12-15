@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T09:18:45.549Z",
+  "updatedAt": "2026-12-15T09:20:28.213Z",
   "meta": {
     "siteTitle": "Yacine Berkani | ML Engineer",
     "description": "Portfolio de Yacine Berkani - ML Engineer spécialisé en MLOps, LLM, RAG et GCP",
@@ -28,7 +28,7 @@
       "Cloud Architect GCP",
       "Data Engineer"
     ],
-    "heroDescription": "Ingénieur Machine Learning spécialisé dans la conception et l'industrialisation de solutions IA en production. Spécialisé en **LLM, RAG, MLOps** et architectures cloud **GCP**. Je transforme des modèles en services robustes, scalables et réellement utilisés.",
+    "heroDescription": "AI Engineer chez DATALYN, je conçois et je mets en production des solutions d'IA générative et d'agents autonomes (LLM, RAG, LangChain, LangGraph, MCP). Je couvre toute la chaîne, du prototype à la production (MLOps/LLMOps, CI/CD, observabilité), en squad agile et avec les exigences de sécurité des environnements industriels critiques.",
     "heroBadges": [
       {
         "label": "AI",
