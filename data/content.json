@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T09:14:21.676Z",
+  "updatedAt": "2026-12-15T09:18:45.549Z",
   "meta": {
     "siteTitle": "Yacine Berkani | ML Engineer",
     "description": "Portfolio de Yacine Berkani - ML Engineer spécialisé en MLOps, LLM, RAG et GCP",
@@ -52,7 +52,9 @@
       "paragraphs": [
         "AI Engineer chez DATALYN, je conçois et je mets en production des solutions d'IA générative et d'IA agentique qui apportent une vraie valeur métier.",
         "J'interviens sur toute la chaîne :",
-        "- LLM : intégration et optimisation (prompt engineering, few-shot, fine-tuning). - Agents : conception d'agents autonomes et de systèmes multi-agents (LangChain, LangGraph, MCP). - RAG : architectures RAG et bases vectorielles. Industrialisation : pipelines, suivi des expérimentations, tests, CI/CD, conteneurisation et observabilité.",
+        "- LLM : intégration et optimisation (prompt engineering, few-shot, fine-tuning).",
+        "- Agents : conception d'agents autonomes et de systèmes multi-agents (LangChain, LangGraph, MCP).",
+        "- RAG : architectures RAG et bases vectorielles. Industrialisation : pipelines, suivi des expérimentations, tests, CI/CD, conteneurisation et observabilité.",
         "Mon parcours mélange une solide culture Data et une pratique concrète du MLOps et du LLMOps. Je m'occupe de l'évaluation des modèles jusqu'à leur exploitation en production. Je travaille avec les exigences de traçabilité et de sécurité des environnements industriels critiques.",
         "Je travaille en squad agile, entre les équipes Produit, Data, IT et Sécurité. Je sais aussi expliquer l'IA simplement à des personnes non techniques."
       ],
@@ -308,20 +310,14 @@
       "results": [
         {
           "label": "Couverture de tests > 80%",
-          "icon": "fas fa-puzzle-piece"
+          "icon": "fas fa-award"
         },
         {
           "label": "-  70% du temps d’analyse",
           "icon": "fas fa-rocket"
         }
       ],
-      "technologies": [
-        "Python",
-        "MCP",
-        "GCP",
-        "BigQuery",
-        "Cloud Asset Inventory"
-      ],
+      "technologies": [],
       "id": "exp-ai-engineer-llmops-orange"
     },
     {
