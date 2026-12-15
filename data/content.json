@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-18T21:23:09.940Z",
+  "updatedAt": "2026-12-15T09:14:21.676Z",
   "meta": {
     "siteTitle": "Yacine Berkani | ML Engineer",
     "description": "Portfolio de Yacine Berkani - ML Engineer spécialisé en MLOps, LLM, RAG et GCP",
@@ -50,26 +50,27 @@
     "about": {
       "subtitle": "Passionné par l'industrialisation de l'IA",
       "paragraphs": [
-        "Je travaille sur des sujets de ==machine learning en production==, avec une vraie appétence pour tout ce qui touche à l'industrialisation et à la scalabilité.",
-        "Chez **Assystem**, j'ai conçu une solution complète sur ==GCP== pour automatiser l'analyse de documents techniques, en allant du pipeline de données jusqu'à l'exposition via API, avec des contraintes fortes de performance et de fiabilité.",
-        "J'ai notamment travaillé sur des architectures basées sur des ==LLM et du RAG==, avec du fine-tuning (QLoRA) et de l'A/B testing en production. Ce que j'aime dans mon métier, c'est transformer des modèles en services réellement utilisés, ==robustes et monitorés==.",
-        "J'interviens aussi bien sur la partie **data**, **ML** que sur **l'infrastructure**, avec une forte sensibilité MLOps."
+        "AI Engineer chez DATALYN, je conçois et je mets en production des solutions d'IA générative et d'IA agentique qui apportent une vraie valeur métier.",
+        "J'interviens sur toute la chaîne :",
+        "- LLM : intégration et optimisation (prompt engineering, few-shot, fine-tuning). - Agents : conception d'agents autonomes et de systèmes multi-agents (LangChain, LangGraph, MCP). - RAG : architectures RAG et bases vectorielles. Industrialisation : pipelines, suivi des expérimentations, tests, CI/CD, conteneurisation et observabilité.",
+        "Mon parcours mélange une solide culture Data et une pratique concrète du MLOps et du LLMOps. Je m'occupe de l'évaluation des modèles jusqu'à leur exploitation en production. Je travaille avec les exigences de traçabilité et de sécurité des environnements industriels critiques.",
+        "Je travaille en squad agile, entre les équipes Produit, Data, IT et Sécurité. Je sais aussi expliquer l'IA simplement à des personnes non techniques."
       ],
       "facts": [
         {
-          "icon": "fas fa-map-marker-alt",
           "label": "Localisation",
-          "value": "Île-de-France"
+          "value": "Île-de-France",
+          "icon": "fas fa-map-marker-alt"
         },
         {
-          "icon": "fas fa-graduation-cap",
           "label": "Formation",
-          "value": "Master Big Data - Data Science"
+          "value": "Master Big Data - Data Science",
+          "icon": "fas fa-graduation-cap"
         },
         {
-          "icon": "fas fa-language",
           "label": "Langues",
-          "value": "FR, EN, Kabyle"
+          "value": "FR, EN, Kabyle",
+          "icon": "fas fa-language"
         }
       ]
     }
@@ -299,35 +300,60 @@
   },
   "experiences": [
     {
+      "role": "AI Engineer LLMOps",
+      "company": "Orange",
+      "start": "Jan 2026",
+      "end": "Oct 2026",
+      "description": "Agent FinOps sur GCP. J'ai conçu un agent IA qui répond de façon dynamique aux questions de coûts cloud. Il s'appuie sur des serveurs MCP que j'ai introduits dans le projet. Il croise trois sources : Cloud Asset Inventory, les tables de facturation BigQuery et les release notes GCP. Il repère les changements de prix, mesure leur impact et simule des scénarios de coûts par équipe.",
+      "results": [
+        {
+          "label": "Couverture de tests > 80%",
+          "icon": "fas fa-puzzle-piece"
+        },
+        {
+          "label": "-  70% du temps d’analyse",
+          "icon": "fas fa-rocket"
+        }
+      ],
+      "technologies": [
+        "Python",
+        "MCP",
+        "GCP",
+        "BigQuery",
+        "Cloud Asset Inventory"
+      ],
+      "id": "exp-ai-engineer-llmops-orange"
+    },
+    {
       "id": "exp-assystem",
-      "role": "ML Engineer",
+      "role": "AI Engineer",
       "company": "Assystem EOS",
       "start": "Oct 2024",
       "end": "Fév 2026",
       "description": "Conception d'une solution complète sur **GCP** pour automatiser l'analyse de documents techniques. Mise en place de pipelines **Airflow**, architecture **RAG avec FastAPI sur Cloud Run**, et fine-tuning de **Gemma 3 4B via QLoRA**.",
       "results": [
         {
-          "icon": "fas fa-rocket",
-          "label": "-60% temps d'analyse"
+          "label": "-60% temps d'analyse",
+          "icon": "fas fa-rocket"
         },
         {
-          "icon": "fas fa-bullseye",
-          "label": "95,2% de détection"
+          "label": "95,2% de détection",
+          "icon": "fas fa-bullseye"
         }
       ],
       "technologies": []
     },
     {
       "id": "exp-paragraphe-2",
-      "role": "ML Engineer",
+      "role": "AI Engineer",
       "company": "Laboratoire Paragraphe",
       "start": "Juil 2023",
       "end": "Sept 2024",
       "description": "Développement d'un moteur de recommandation de contenu scientifique. Utilisation de **RAG, LLaMA-3, BERTopic** et similarité cosinus pour optimiser la pertinence des recommandations.",
       "results": [
         {
-          "icon": "fas fa-bolt",
-          "label": "-70% temps de traitement"
+          "label": "-70% temps de traitement",
+          "icon": "fas fa-bolt"
         }
       ],
       "technologies": []
