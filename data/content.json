@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T09:20:28.213Z",
+  "updatedAt": "2026-12-15T09:22:44.994Z",
   "meta": {
     "siteTitle": "Yacine Berkani | ML Engineer",
     "description": "Portfolio de Yacine Berkani - ML Engineer spécialisé en MLOps, LLM, RAG et GCP",
@@ -310,7 +310,7 @@
       "results": [
         {
           "label": "Couverture de tests > 80%",
-          "icon": "fas fa-award"
+          "icon": "fas fa-bullseye"
         },
         {
           "label": "-  70% du temps d’analyse",
